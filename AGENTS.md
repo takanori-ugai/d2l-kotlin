@@ -9,7 +9,7 @@ This repository adapts *Dive into Deep Learning* to Kotlin and Deep Java Library
 
 ## Build, Test, and Development Commands
 
-- For local notebook runs, use `$HOME/D2J/build/libs/D2J-1.0-SNAPSHOT.jar` as the helper library. The attention, modern convolutional network, modern recurrent network, and optimization chapters and the LeNet notebook use the absolute path in `@file:DependsOn` where they need D2J. Update it for a different checkout of D2J. For notebooks that still use a relative dependency, run `cp "$HOME/D2J/build/libs/D2J-1.0-SNAPSHOT.jar" .` from the repository root. Keep the copied JAR out of contributor commits.
+- For local notebook runs, use `$HOME/D2J/build/libs/D2J-1.0-SNAPSHOT.jar` as the helper library. The attention, modern convolutional network, recurrent neural network, modern recurrent network, and optimization chapters and the LeNet notebook use the absolute path in `@file:DependsOn` where they need D2J. Update it for a different checkout of D2J. For notebooks that still use a relative dependency, run `cp "$HOME/D2J/build/libs/D2J-1.0-SNAPSHOT.jar" .` from the repository root. Keep the copied JAR out of contributor commits.
 - Run `jupyter notebook` from the repository root after installing Jupyter and the Kotlin kernel. Open a chapter notebook and run its cells in order.
 - Run `bash test_notebook.sh ndarray.ipynb` for one notebook or `bash test_notebook.sh chapter_preliminaries` for a chapter. The script executes notebooks with nbconvert and saves HTML under `test_output/`.
 - Run `bash build_html.sh` for the full book build. It requires d2lbook, AWS access, and external assets, and writes to `_build/html/`.
